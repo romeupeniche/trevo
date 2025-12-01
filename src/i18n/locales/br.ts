@@ -1,0 +1,135 @@
+// i18n/br.ts
+export const br = {
+  common: {
+    yes: "Sim",
+    no: "Não",
+    ok: "OK",
+    cancel: "Cancelar",
+    changeLanguage: "Mudar Idioma",
+    unsavedChangesTitle: "Alterações não Salvas",
+    unsavedChangesMessage:
+      "Você tem dados não salvos. Tem certeza que deseja voltar e perder o progresso?",
+    exitConfirmationCancelText: "Ficar na Tela",
+    exitConfirmationConfirmText: "Sair e Descartar",
+  },
+  auth: {
+    login: "Entrar",
+    // user: "Usuário",
+    // password: "Senha",
+    // forgotPass: "Esqueceu a senha?",
+    // loginMsg: "Acesse sua conta",
+    // loginSubtitle: "Que bom ter você aqui,\nFaça login para começar!",
+    // logout: "Sair",
+    // confirmLogout: "Tem certeza que deseja deslogar?",
+    // continueAs: "Continuar como",
+  },
+  pages: {
+    login: {
+      title: "Acesse sua conta",
+      subtitle: "Que bom ter você aqui,\nfaça login para começar!",
+      forgotPass: "Esqueceu a senha?",
+      username: "Usuário",
+      password: "Senha",
+      usernamePlaceholder: "ex: romeu_peniche",
+      passwordPlaceholderHidden: "ex: *************",
+      passwordPlaceholderShown: "ex: ronaldofenomeno123",
+      continueAsTitle: "Bem-vindo de volta, {{name}}!",
+      continueAsSubtitle: "Vamos continuar de onde você parou.",
+    },
+
+    settings: {
+      title: "Ajustes",
+      areas: {
+        general: "Geral",
+        dangerZone: "Área de Perigo",
+        support: "Suporte",
+      },
+      buttons: {
+        profile: "Perfil",
+        language: "Idioma",
+        helpSupport: "Ajuda e Suporte",
+        reports: "Reportes",
+        return: "Voltar para Painel",
+        logout: "Sair",
+        confirmLogout: "Tem certeza que deseja deslogar?",
+      },
+    },
+    home: {
+      welcomeText: "Olá, {{name}}",
+      title: "Painel",
+      reviewLeft: {
+        totalInvoices: "{{val}} faturas",
+        totalPackages: "Pacotes",
+        totalStops: "Paradas",
+        totalKegs: "Barris",
+        est_time: "{{val}} rest.",
+        totalPickups: "Coletas",
+        totalWeight: "{{val}}",
+      },
+      deliveryCategorySummary: {
+        lcbo_beer: "LCBO / Beer Store",
+        big_retail: "Supermercado",
+        horeca: "Bares e Clubes",
+        convenience: "Conveniência",
+        d2c: "Pessoa Física",
+        others: "Outros",
+      },
+      nextDelivery: {
+        go: "Ir",
+      },
+      deliveryDetails: {
+        photo: "Foto",
+        obsTitle: "Observações",
+        orderInstructions: "Instruções do Pedido",
+        personalObs: "Observação Pessoal",
+        personalObsSub: "Lembrete privado, visível só para você.",
+        noNotes: "Nenhuma instrução de entrega fornecida.",
+        personalObsPlaceholder:
+          "Lembrete privado: Cuidado com o cachorro, Senha da porta: 1234. (Salvo para este endereço.)",
+        reportMessagePlaceholder:
+          '"O endereço está incorreto, o correto é Rua ABC, 123." ou "O nome do local é [Nome Correto], não [Nome Errado]."',
+        addressError: "Endereço Errado",
+        timeError: "Horário de Fechar",
+        nameError: "Nome Errado",
+        categoryError: "Categoria Errada",
+        itemError: "Erro no Item",
+        reportProblemTitle: "Qual é o Problema?",
+        submitReportTitle: "Enviar Reporte",
+        productDetailsTitle: "Detalhes do Produto",
+        loading: "Preparando os detalhes do seu pedido...",
+      },
+    },
+    photoCapture: {
+      permissionTitle: "Conceder Permissão",
+      permissionText:
+        "É preciso ter permissão para acessar a câmera. Por favor, acesse as configurações do seu dispositivo para permitir.",
+      confirmPhoto: "Confirmar Foto? ",
+      proofOfDelivery: "Prova de Entrega",
+    },
+    orderPhotosConfirmation: {
+      success: "Sucesso",
+      partial: "Parcial",
+      failed: "Falho",
+      signed: "Assinado",
+      notSigned: "Não Assinado",
+      finalizeOrder: "Finalizar Pedido",
+      deliveryFailed: {
+        missingLoad: "Carga em Falta",
+        clientRefused: "Cliente Recusou",
+        locationNotFound: "Loc. Não Encontrada",
+        locationClosed: "Loc. Fechada",
+        productDamaged: "Produto Avariado",
+        incompleteDocs: "Doc. Incompleta",
+        title: "Motivo da Falha na Entrega",
+        message:
+          "Selecione o principal motivo pelo qual o pedido não foi finalizado.",
+      },
+    },
+    welcome: {
+      title: "Bem-vindo ao",
+      subtitle:
+        "Um app que facilita sua rotina, ajudando você a organizar e gerenciar suas entregas de forma simples, rápida e eficiente.",
+      continueAs: "Continuar como",
+    },
+  },
+} as const;
